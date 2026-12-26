@@ -80,6 +80,8 @@ python predict_pet_breed.py --model-dir exported_models/mobilenetv2_transfer --i
 
 ## Team
 
-Course project by a team of three, National Economics University (Hanoi), 2026. Code: Lương Thế Hiếu ([@adcc17](https://github.com/adcc17)).
+Course project by a team of three, National Economics University (Hanoi), 2026.
+
+Lương Thế Hiếu ([@adcc17](https://github.com/adcc17)), code · Bế Thành Tiến ([@Tienachilles](https://github.com/Tienachilles)) · Lê Huy Hoàng ([@helian16](https://github.com/helian16))
 
 Dataset: O. M. Parkhi, A. Vedaldi, A. Zisserman, C. V. Jawahar, "Cats and Dogs", CVPR 2012.
