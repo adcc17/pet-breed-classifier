@@ -1,0 +1,9 @@
+numpy
+pandas
+scikit-learn
+matplotlib
+jinja2
+pillow
+scipy
+tensorflow>=2.16
+jupyter

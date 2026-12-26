@@ -1,0 +1,20 @@
+# Dataset and trained models are too large for git (see README)
+data/
+exported_models/
+report_figures/
+*.keras
+*.h5
+*.zip
+
+# Python / Jupyter
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.venv/
+venv/
+
+# Editor / OS
+.vscode/
+.DS_Store
+Thumbs.db
+desktop.ini

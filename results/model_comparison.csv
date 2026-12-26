@@ -1,0 +1,6 @@
+model,training,parameters,test_accuracy,macro_precision,macro_recall,macro_f1
+Simple CNN,from scratch,115205,0.1194,0.1408,0.1198,0.1057
+Compact DenseNet,from scratch,1749165,0.1818,0.2417,0.1815,0.1618
+Residual CNN,from scratch,11337733,0.2832,0.3401,0.2838,0.2672
+ResNet50,transfer learning,24121765,0.8896,0.8941,0.8891,0.8889
+MobileNetV2,transfer learning,2595429,0.8934,0.8964,0.8928,0.8927
